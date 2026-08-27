@@ -1,0 +1,3 @@
+from .message_handler import register_message_handler
+from .command_handler import register_command_handlers
+from .action_handler import register_action_handlers
