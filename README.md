@@ -196,7 +196,7 @@ move 7 today 6:30pm
 
 ---
 
-## 🚢 Deployment (Production)
+##  Deployment (Production)
 
 ### Option A: Run as a systemd Service (Linux VPS)
 
@@ -309,6 +309,6 @@ The codebase is designed to be easy to extend:
 
 ---
 
-## 📄 License
+##  License
 
 MIT — use it however you like!
