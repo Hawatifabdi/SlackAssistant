@@ -311,4 +311,4 @@ The codebase is designed to be easy to extend:
 
 ##  License
 
-MIT — use it however you like!
+MIT 
