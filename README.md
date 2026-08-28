@@ -1,4 +1,4 @@
-# 🤖 Personal Assistant Slack Bot
+#  Personal Assistant Slack Bot
 
 A production-ready Slack bot that acts as your personal task manager. Send it a message like *"remind me to submit the report tomorrow at 5pm"* and it will save the task, schedule reminders, and send you a DM when it's due.
 
