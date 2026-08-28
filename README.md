@@ -4,7 +4,7 @@ A production-ready Slack bot that acts as your personal task manager. Send it a 
 
 ---
 
-## ✨ Features
+##  Features
 
 | Feature | Description |
 |---|---|
@@ -19,7 +19,7 @@ A production-ready Slack bot that acts as your personal task manager. Send it a 
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 slack-assistant/
@@ -54,7 +54,7 @@ slack-assistant/
 
 ---
 
-## 🚀 Setup Guide
+##  Setup Guide
 
 ### Step 1: Create a Slack App
 
@@ -156,7 +156,7 @@ Open Slack, find the bot under **Apps**, and send it a message!
 
 ---
 
-## 💬 Usage Examples
+##  Usage Examples
 
 ### Creating Tasks
 ```
@@ -261,7 +261,7 @@ docker run -d --name slack-assistant \
 
 ---
 
-## 🔧 Configuration
+## Configuration
 
 All configuration is in `.env`:
 
@@ -278,7 +278,7 @@ All configuration is in `.env`:
 
 ---
 
-## 🐛 Troubleshooting
+##  Troubleshooting
 
 **Bot doesn't respond to messages:**
 - Make sure `message.im` event is subscribed in Event Subscriptions
@@ -297,7 +297,7 @@ All configuration is in `.env`:
 
 ---
 
-## 🧩 Extending the Bot
+##  Extending the Bot
 
 The codebase is designed to be easy to extend:
 
